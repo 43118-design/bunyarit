@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>น้ำตกเอราวัณ | น้ำตกเมืองกาญจนบุรี</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #f4faf6;
+    color: #173b29;
+}
+
+nav {
+    background: #063b22;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #67df91;
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: #67df91;
+}
+
+.hero {
+    height: 65vh;
+    background:
+        linear-gradient(rgba(0,35,20,.25), rgba(0,0,0,.7)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Erawan%20Waterfall.jpg")
+        center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: clamp(45px, 8vw, 90px);
+    text-shadow: 0 5px 20px rgba(0,0,0,.7);
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 20px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title h2 {
+    color: #187746;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.title p {
+    color: #607568;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.content img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.text p {
+    line-height: 1.9;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.cards {
+    margin-top: 55px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #19834d;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 55px;
+}
+
+.btn {
+    padding: 13px 25px;
+    border-radius: 30px;
+    background: #238b52;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #42bd73;
+}
+
+footer {
+    background: #063b22;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:800px) {
+    .menu {
+        display: none;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .content img {
+        height: 300px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+    KANCHANABURI<span>.</span>
+</div>
+
+<ul class="menu">
+    <li><a href="index.html">หน้าปก</a></li>
+    <li><a href="erawan.html">เอราวัณ</a></li>
+    <li><a href="huai-mae-khamin.html">ห้วยแม่ขมิ้น</a></li>
+    <li><a href="sai-yok-yai.html">ไทรโยคใหญ่</a></li>
+    <li><a href="sai-yok-noi.html">ไทรโยคน้อย</a></li>
+    <li><a href="jokkradin.html">จ๊อกกระดิ่น</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>น้ำตกเอราวัณ</h1>
+        <p>หนึ่งในน้ำตกที่สวยงามที่สุดของจังหวัดกาญจนบุรี</p>
+    </div>
+</section>
+
+<main class="container">
+
+<div class="title">
+    <h2>น้ำตกเอราวัณ</h2>
+    <p>ความงดงามของสายน้ำท่ามกลางผืนป่า</p>
+</div>
+
+<div class="content">
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Erawan%20Waterfall.jpg"
+     alt="น้ำตกเอราวัณ">
+
+<div class="text">
+
+<p>
+น้ำตกเอราวัณ ตั้งอยู่ในอุทยานแห่งชาติเอราวัณ
+อำเภอศรีสวัสดิ์ จังหวัดกาญจนบุรี เป็นสถานที่
+ท่องเที่ยวทางธรรมชาติที่มีชื่อเสียงอย่างมาก
+ของจังหวัด
+</p>
+
+<p>
+จุดเด่นของน้ำตกคือสายน้ำที่ไหลลดหลั่นลงมา
+ทั้งหมด 7 ชั้น แต่ละชั้นมีลักษณะสวยงาม
+แตกต่างกัน รายล้อมด้วยป่าไม้และภูเขา
+ทำให้บรรยากาศร่มรื่นและสดชื่น
+</p>
+
+<p>
+นักท่องเที่ยวสามารถเดินศึกษาธรรมชาติ
+ชมสายน้ำ ถ่ายภาพ และพักผ่อนตามจุดต่าง ๆ
+ของน้ำตกได้
+</p>
+
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>💧 น้ำตก 7 ชั้น</h3>
+<p>
+น้ำตกมีทั้งหมด 7 ชั้น แต่ละชั้นมีความสวยงาม
+และบรรยากาศแตกต่างกัน
+</p>
+</div>
+
+<div class="card">
+<h3>🌳 ธรรมชาติอุดมสมบูรณ์</h3>
+<p>
+รายล้อมด้วยป่าไม้ ภูเขา และพืชพรรณ
+ทำให้มีบรรยากาศร่มรื่น
+</p>
+</div>
+
+<div class="card">
+<h3>📷 จุดถ่ายภาพ</h3>
+<p>
+มีมุมธรรมชาติและสายน้ำสวยงาม
+เหมาะสำหรับการถ่ายภาพ
+</p>
+</div>
+
+</div>
+
+<div class="navigation">
+<a class="btn" href="index.html">← กลับหน้าปก</a>
+<a class="btn" href="huai-mae-khamin.html">หน้าถัดไป →</a>
+</div>
+
+</main>
+
+<footer>
+น้ำตกเมืองกาญจนบุรี | น้ำตกเอราวัณ
+</footer>
+
+</body>
+</html>

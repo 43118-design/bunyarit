@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>น้ำตกห้วยแม่ขมิ้น | น้ำตกเมืองกาญจนบุรี</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #f4faf6;
+    color: #173b29;
+}
+
+nav {
+    background: #063b22;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #67df91;
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #67df91;
+}
+
+.hero {
+    height: 65vh;
+    background:
+        linear-gradient(rgba(0,35,20,.2), rgba(0,0,0,.7)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Huai%20Mae%20Khamin%20Waterfall1.jpg")
+        center / cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: clamp(45px,8vw,85px);
+    text-shadow: 0 5px 20px rgba(0,0,0,.7);
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 20px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title h2 {
+    font-size: 38px;
+    color: #197847;
+}
+
+.title p {
+    margin-top: 10px;
+    color: #607568;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.content img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.text p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.cards {
+    margin-top: 55px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.card h3 {
+    color: #19834d;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 55px;
+}
+
+.btn {
+    padding: 13px 25px;
+    border-radius: 30px;
+    background: #238b52;
+    color: white;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #42bd73;
+}
+
+footer {
+    background: #063b22;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:800px) {
+    .menu {
+        display: none;
+    }
+
+    .content,
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+KANCHANABURI<span>.</span>
+</div>
+
+<ul class="menu">
+<li><a href="index.html">หน้าปก</a></li>
+<li><a href="erawan.html">เอราวัณ</a></li>
+<li><a href="huai-mae-khamin.html">ห้วยแม่ขมิ้น</a></li>
+<li><a href="sai-yok-yai.html">ไทรโยคใหญ่</a></li>
+<li><a href="sai-yok-noi.html">ไทรโยคน้อย</a></li>
+<li><a href="jokkradin.html">จ๊อกกระดิ่น</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+<h1>น้ำตกห้วยแม่ขมิ้น</h1>
+<p>สายน้ำ 7 ชั้นกลางธรรมชาติอันงดงาม</p>
+</div>
+
+</section>
+
+<main class="container">
+
+<div class="title">
+<h2>น้ำตกห้วยแม่ขมิ้น</h2>
+<p>ธรรมชาติสวยงามแห่งอำเภอศรีสวัสดิ์</p>
+</div>
+
+<div class="content">
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Huai%20Mae%20Khamin%20Waterfall1.jpg"
+     alt="น้ำตกห้วยแม่ขมิ้น">
+
+<div class="text">
+
+<p>
+น้ำตกห้วยแม่ขมิ้น ตั้งอยู่ในพื้นที่อุทยานแห่งชาติ
+เขื่อนศรีนครินทร์ อำเภอศรีสวัสดิ์ จังหวัดกาญจนบุรี
+เป็นน้ำตกที่มีชื่อเสียงด้านความสวยงามของสายน้ำ
+และธรรมชาติรอบบริเวณ
+</p>
+
+<p>
+น้ำตกมีทั้งหมด 7 ชั้น แต่ละชั้นมีความแตกต่างกัน
+ทั้งลักษณะของสายน้ำ โขดหิน และป่าไม้
+ทำให้สามารถเดินชมธรรมชาติและสัมผัส
+บรรยากาศที่สงบได้
+</p>
+
+<p>
+บริเวณโดยรอบเต็มไปด้วยต้นไม้และภูเขา
+จึงเหมาะกับการพักผ่อน ชมวิว และถ่ายภาพ
+</p>
+
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>💦 7 ชั้น</h3>
+<p>
+น้ำตกมีสายน้ำลดหลั่นผ่านชั้นหิน
+เกิดเป็นทัศนียภาพที่สวยงาม
+</p>
+</div>
+
+<div class="card">
+<h3>🌿 ป่าเขียวขจี</h3>
+<p>
+พื้นที่โดยรอบมีต้นไม้จำนวนมาก
+สร้างความร่มรื่นและความสดชื่น
+</p>
+</div>
+
+<div class="card">
+<h3>🏞️ ชมธรรมชาติ</h3>
+<p>
+เหมาะสำหรับผู้ที่ต้องการพักผ่อน
+และสัมผัสธรรมชาติอย่างใกล้ชิด
+</p>
+</div>
+
+</div>
+
+<div class="navigation">
+<a class="btn" href="erawan.html">← ก่อนหน้า</a>
+<a class="btn" href="sai-yok-yai.html">หน้าถัดไป →</a>
+</div>
+
+</main>
+
+<footer>
+น้ำตกเมืองกาญจนบุรี | น้ำตกห้วยแม่ขมิ้น
+</footer>
+
+</body>
+</html>

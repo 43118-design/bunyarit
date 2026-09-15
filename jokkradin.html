@@ -1,0 +1,603 @@
+```html
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>น้ำตกจ๊อกกระดิ่น | น้ำตกเมืองกาญจนบุรี</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #f4faf6;
+    color: #173b29;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    background: #063b22;
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #67df91;
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #67df91;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 65vh;
+
+    background:
+        linear-gradient(
+            rgba(0, 35, 20, 0.20),
+            rgba(0, 0, 0, 0.72)
+        ),
+
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Chokkradin%20Waterfall%20Thong%20Pha%20Phum%20National%20Park%2001.jpg")
+        center center / cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 90px);
+    text-shadow:
+        0 5px 20px rgba(0,0,0,0.8);
+
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 21px;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.8);
+}
+
+/* =========================
+   MAIN
+========================= */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.title h2 {
+    color: #197847;
+    font-size: 40px;
+}
+
+.title p {
+    color: #607568;
+    margin-top: 10px;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+}
+
+.content-image {
+    width: 100%;
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,0.18);
+}
+
+.text p {
+    font-size: 17px;
+    line-height: 1.9;
+
+    margin-bottom: 20px;
+}
+
+/* =========================
+   INFORMATION
+========================= */
+
+.highlight {
+    margin-top: 55px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff5e7,
+            #eefaf2
+        );
+
+    border-radius: 20px;
+
+    padding: 35px;
+}
+
+.highlight h3 {
+    color: #197847;
+    font-size: 28px;
+
+    margin-bottom: 15px;
+}
+
+.highlight p {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards {
+    margin-top: 30px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.card {
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    color: #19834d;
+
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.navigation {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 55px;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 13px 28px;
+
+    background: #238b52;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #42bd73;
+
+    transform: translateY(-2px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #063b22;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    line-height: 1.8;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+    .menu {
+        display: none;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .content-image {
+        height: 350px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .btn {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<nav>
+
+    <div class="logo">
+        KANCHANABURI<span>.</span>
+    </div>
+
+    <ul class="menu">
+
+        <li>
+            <a href="index.html">หน้าปก</a>
+        </li>
+
+        <li>
+            <a href="erawan.html">เอราวัณ</a>
+        </li>
+
+        <li>
+            <a href="huai-mae-khamin.html">
+                ห้วยแม่ขมิ้น
+            </a>
+        </li>
+
+        <li>
+            <a href="sai-yok-yai.html">
+                ไทรโยคใหญ่
+            </a>
+        </li>
+
+        <li>
+            <a href="sai-yok-noi.html">
+                ไทรโยคน้อย
+            </a>
+        </li>
+
+        <li>
+            <a href="jokkradin.html">
+                จ๊อกกระดิ่น
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            น้ำตกจ๊อกกระดิ่น
+        </h1>
+
+        <p>
+            สายน้ำงดงามกลางขุนเขาทองผาภูมิ
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTENT
+========================= -->
+
+<main class="container">
+
+
+    <div class="title">
+
+        <h2>
+            น้ำตกจ๊อกกระดิ่น
+        </h2>
+
+        <p>
+            ความงดงามของธรรมชาติแห่งอำเภอทองผาภูมิ
+        </p>
+
+    </div>
+
+
+    <div class="content">
+
+
+        <!-- รูปภาพจริง -->
+
+        <img
+            class="content-image"
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Chokkradin%20Waterfall%20Thong%20Pha%20Phum%20National%20Park%2001.jpg"
+            alt="น้ำตกจ๊อกกระดิ่น อุทยานแห่งชาติทองผาภูมิ"
+        >
+
+
+        <div class="text">
+
+            <p>
+                น้ำตกจ๊อกกระดิ่น เป็นน้ำตกที่มีชื่อเสียง
+                ของจังหวัดกาญจนบุรี ตั้งอยู่ในพื้นที่
+                อำเภอทองผาภูมิ บริเวณอุทยานแห่งชาติ
+                ทองผาภูมิ
+            </p>
+
+
+            <p>
+                น้ำตกมีลักษณะเป็นสายน้ำที่ไหลลงมา
+                จากหน้าผาหิน ก่อนตกลงสู่แอ่งน้ำ
+                ด้านล่าง ท่ามกลางภูเขาและผืนป่า
+                ที่อุดมสมบูรณ์
+            </p>
+
+
+            <p>
+                บรรยากาศโดยรอบมีความร่มรื่นและ
+                สดชื่น เหมาะสำหรับผู้ที่ชื่นชอบ
+                การท่องเที่ยวเชิงธรรมชาติ
+                การชมวิว และการถ่ายภาพ
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         HIGHLIGHT
+    ========================= -->
+
+    <div class="highlight">
+
+        <h3>
+            🏔️ เสน่ห์ของน้ำตกจ๊อกกระดิ่น
+        </h3>
+
+        <p>
+            จุดเด่นของน้ำตกจ๊อกกระดิ่นคือสายน้ำ
+            ที่ไหลลงมาจากหน้าผาท่ามกลางภูเขา
+            และป่าไม้ ทำให้เกิดทัศนียภาพที่สวยงาม
+            และมีบรรยากาศที่เป็นธรรมชาติอย่างมาก
+        </p>
+
+        <p>
+            นักท่องเที่ยวสามารถชมความสวยงามของ
+            น้ำตก พักผ่อนท่ามกลางธรรมชาติ
+            และเก็บภาพความประทับใจกลับไปได้
+        </p>
+
+    </div>
+
+
+    <!-- =========================
+         CARDS
+    ========================= -->
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <h3>
+                💦 สายน้ำสวย
+            </h3>
+
+            <p>
+                สายน้ำไหลลงจากหน้าผาสู่แอ่งน้ำ
+                เกิดเป็นภาพธรรมชาติที่สวยงาม
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                ⛰️ ภูเขาและป่าไม้
+            </h3>
+
+            <p>
+                พื้นที่โดยรอบเต็มไปด้วยภูเขา
+                และผืนป่า ทำให้มีบรรยากาศร่มรื่น
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                📸 จุดถ่ายภาพ
+            </h3>
+
+            <p>
+                น้ำตกและธรรมชาติรอบด้าน
+                เหมาะสำหรับการถ่ายภาพ
+                และเก็บความประทับใจ
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         NAVIGATION BUTTONS
+    ========================= -->
+
+    <div class="navigation">
+
+        <a
+            class="btn"
+            href="sai-yok-noi.html"
+        >
+            ← หน้าก่อนหน้า
+        </a>
+
+
+        <a
+            class="btn"
+            href="index.html"
+        >
+            กลับหน้าปก →
+        </a>
+
+    </div>
+
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        น้ำตกเมืองกาญจนบุรี
+    </p>
+
+    <p>
+        น้ำตกจ๊อกกระดิ่น จังหวัดกาญจนบุรี
+    </p>
+
+    <p>
+        ภาพประกอบ: Wikimedia Commons
+    </p>
+
+</footer>
+
+
+</body>
+</html>
+```
+
+**จุดที่แก้สำคัญที่สุด** คือเปลี่ยนจาก
+
+```html
+Jokkradin%20Waterfall.jpg
+```
+
+เป็นไฟล์จริง:
+
+```html
+Chokkradin%20Waterfall%20Thong%20Pha%20Phum%20National%20Park%2001.jpg
+```
+
+ไฟล์นี้เป็นภาพ **น้ำตกจ๊อกกระดิ่น อุทยานแห่งชาติทองผาภูมิ** โดยตรง และ Wikimedia Commons ระบุว่าภาพมีความละเอียดต้นฉบับ 3,855 × 5,782 พิกเซล
+
+ถ้าเปิดแล้วยังไม่ขึ้น ให้กด **Ctrl + F5** ใน Chrome/Edge เพื่อรีเฟรชโดยไม่ใช้ cache ครับ
